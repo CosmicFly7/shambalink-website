@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShambaLink | Organic Outgrower Network</title>
+    <style>
+        :root {
+            --primary-green: #2e7d32;
+            --light-green: #e8f5e9;
+            --dark-text: #1b1b1b;
+            --light-text: #ffffff;
+            --accent: #fbc02d;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-green);
+            color: var(--light-text);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--light-text);
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: var(--light-text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .hero {
+            background-color: var(--light-green);
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-green);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .btn {
+            background-color: var(--primary-green);
+            color: var(--light-text);
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #1b5e20;
+        }
+
+        .section {
+            padding: 4rem 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--primary-green);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--primary-green);
+        }
+
+        .card h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-green);
+        }
+
+        footer {
+            background-color: var(--dark-text);
+            color: var(--light-text);
+            text-align: center;
+            padding: 2rem 5%;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none; /* Add a hamburger menu for full mobile implementation later */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">ShambaLink</a>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#buyers">For Buyers</a></li>
+                <li><a href="#farmers">For Farmers</a></li>
+                <li><a href="#products">Products</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Kenya's Most Trusted Organic Supply Network</h1>
+        <p>Providing an AI-enabled organic produce aggregation and distribution system. We give smallholder farmers fair market access while offering households, hotels, and restaurants a credible, traceable non-GMO alternative.</p>
+        <a href="#contact" class="btn" onclick="alert('Contact form coming soon! Reach out to our team directly.')">Partner With Us</a>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">How It Works</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>The Aggregator Model</h3>
+                <p>We do not own farmland. Instead, we coordinate, certify, and consolidate the harvest from a network of organic smallholder farmers.</p>
+            </div>
+            <div class="card">
+                <h3>Batch-Level Traceability</h3>
+                <p>Every delivery features full traceability back to the originating farmer, providing complete transparency for health-conscious consumers and professional kitchens.</p>
+            </div>
+            <div class="card">
+                <h3>AI-Powered Coordination</h3>
+                <p>We utilize technology for harvest coordination, photo-based quality diagnosis, and delivery routing to keep our operations fast, fresh, and asset-light.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="buyers" class="section" style="background-color: var(--light-green);">
+        <h2 class="section-title">Value to Buyers</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Consistent Supply</h3>
+                <p>Enjoy steady, reliable supply and quality despite sourcing from many independent smallholder farms.</p>
+            </div>
+            <div class="card">
+                <h3>Streamlined Purchasing</h3>
+                <p>Deal with a single point of contact and one invoice instead of managing dozens of individual smallholder relationships directly.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="farmers" class="section">
+        <h2 class="section-title">Value to Farmers</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Fair & Prompt Payment</h3>
+                <p>We utilize a fair, transparent price formula and guarantee prompt payments sent directly via M-Pesa.</p>
+            </div>
+            <div class="card">
+                <h3>Market & Certification Access</h3>
+                <p>We connect you to larger buyers (hotels, retailers) and provide free or low-cost access to organic certification and agronomic support.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section" style="background-color: var(--light-green);">
+        <h2 class="section-title">Our Core Produce</h2>
+        <p style="text-align: center; max-width: 600px; margin: 0 auto 2rem auto;">Our Phase 1 focus includes highly-demanded indigenous leafy vegetables and high-value staples, sourced from geographic clusters near Nairobi.</p>
+        <div class="grid">
+            <div class="card">
+                <h3>Indigenous Leafy Greens</h3>
+                <p>Sukuma wiki (kale), managu, terere, saga, and spinach.</p>
+            </div>
+            <div class="card">
+                <h3>High-Value Items</h3>
+                <p>Tomatoes, capsicum, and avocados.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Ready to connect with ShambaLink?</h2>
+        <p style="margin: 1rem 0;">Based in Nairobi, Kenya</p>
+        <p>&copy; 2026 ShambaLink. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
